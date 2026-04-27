@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+mqtt:
+  broker: tcp://127.0.0.1:1883
+  inbound-client-id: springboot-mqtt-inbound
+  outbound-client-id: springboot-mqtt-outbound
+  username: admin
+  password: 123456
+  publish-topic: demo/topic
+  subscribe-topics:
+    - demo/topic
+  qos: 1
+  retained: false
+  clean-session: true
+  connection-timeout: 10
+  keep-alive-interval: 20
+  completion-timeout: 5000
+
+logging:
+  level:
+    com.example.mqtt: info
